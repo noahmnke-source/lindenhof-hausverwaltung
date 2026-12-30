@@ -965,6 +965,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   font-size: var(--t-xs); color: var(--on-dark-mut);
 }
 .foot__credit span { color: var(--on-dark); font-weight: 600; }
+.foot__credit a { transition: color .25s var(--ease); }
+.foot__credit a:hover { color: #fff; text-decoration: underline; text-underline-offset: .2em; }
 
 .totop {
   position: fixed; right: clamp(1rem, 3vw, 2rem); bottom: clamp(1rem, 3vw, 2rem);
